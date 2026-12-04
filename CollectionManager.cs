@@ -13,7 +13,7 @@ namespace VirtualizingItemsPanelScrollByPixel
         private object _source;
 
         public event NotifyCollectionChangedEventHandler CollectionChanged;
-        
+
         public object Source => _source;
 
         public object this[int index] => _sourceList != null ? _sourceList[index] : _indexer.Invoke(_source, new object[] { index });

@@ -533,7 +533,7 @@ namespace VirtualizingItemsPanelScrollByPixel
                 }
 
                 //Обновление вертикального скрулла
-                sizeViewTopChild = Double.IsNaN(sizeViewTopChild) || Double.IsInfinity(sizeViewTopChild) ? 0 : sizeViewTopChild;
+                sizeViewTopChild = double.IsNaN(sizeViewTopChild) || double.IsInfinity(sizeViewTopChild) ? 0 : sizeViewTopChild;
                 _scrollViewCount = _viewCount;
                 if (_panelOffset <= 0)
                 {
@@ -561,7 +561,7 @@ namespace VirtualizingItemsPanelScrollByPixel
                 if (sb.Track != null && sb.Track.ActualHeight > 0)
                 {
                     double ThumbH = _scrollViewCount / (double)CollectionCount * sb.Track.ActualHeight;
-                    if (Double.IsNaN(ThumbH) || Double.IsInfinity(ThumbH))
+                    if (double.IsNaN(ThumbH) || double.IsInfinity(ThumbH))
                     {
                         ThumbH = 0;
                     }
